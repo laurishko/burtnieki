@@ -4,7 +4,7 @@ Vārdu spēle latviešu valodā: 2–4 spēlētāji tīklā (publiskās vai priv
 
 **Spēlēt:** https://laurishko.github.io/burtnieki/
 
-Viss ir vienā failā `index.html`. Tīkla spēlē datori savienojas tieši (WebRTC caur PeerJS).
+Spēle ir vienā failā `index.html`; `manifest.webmanifest` un `sw.js` ļauj to instalēt telefonā un spēlēt pret botiem bez interneta. Tīkla spēlē datori savienojas tieši (WebRTC caur PeerJS).
 
 ## Avoti un licences
 - Vārdnīca: LibreOffice latviešu pareizrakstības vārdnīca (lv_LV, J. Eisaks), LGPL 2.1.

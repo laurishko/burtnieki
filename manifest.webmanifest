@@ -1,0 +1,17 @@
+{
+  "name": "Burtnieki — vārdu spēle latviešu valodā",
+  "short_name": "Burtnieki",
+  "description": "Vārdu spēle latviešu valodā — 2–4 spēlētāji tīklā, pret botiem vai vienā ierīcē.",
+  "lang": "lv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141922",
+  "theme_color": "#141922",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
