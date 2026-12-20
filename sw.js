@@ -1,5 +1,5 @@
 // Burtnieki — darbojas arī bez interneta (spēle pret botiem / vienā ierīcē)
-const CACHE = 'burtnieki-v1';
+const CACHE = 'burtnieki-v2';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -15,7 +15,8 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(req)
+    // no-cache: vienmēr pārjautā serverim, lai uzreiz ielādētos jaunākā versija
+    fetch(req, { cache: 'no-cache' })
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();
